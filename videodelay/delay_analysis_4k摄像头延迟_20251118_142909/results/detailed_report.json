@@ -1,0 +1,50 @@
+{
+  "analysis_info": {
+    "video_file": "4k…„œÒÕ∑—”≥Ÿ.mp4",
+    "analysis_time": "2025-11-18 14:29:35",
+    "video_fps": 30,
+    "output_directory": "delay_analysis_4k…„œÒÕ∑—”≥Ÿ_20251118_142909",
+    "regions": {
+      "phone": [
+        336,
+        427,
+        170,
+        60
+      ],
+      "screen": [
+        697,
+        309,
+        203,
+        109
+      ]
+    }
+  },
+  "best_result": {
+    "method": "difference",
+    "delay_seconds": 0.22,
+    "delay_milliseconds": 220.0,
+    "delay_frames": 6.6,
+    "confidence": 1.5227272727272727,
+    "direction": "positive"
+  },
+  "all_methods": {
+    "correlation": {
+      "delay": 0.0,
+      "confidence": 1.0
+    },
+    "difference": {
+      "delay": 0.22,
+      "confidence": 1.5227272727272727
+    },
+    "moving_window": {
+      "delay": 0.9289203540893801,
+      "confidence": 0.75
+    }
+  },
+  "data_summary": {
+    "frames_analyzed": 800,
+    "duration_seconds": 26.633333333333333,
+    "mean_intensity_phone": 13.455754289215685,
+    "mean_intensity_screen": 162.7914665340986
+  }
+}

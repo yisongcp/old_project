@@ -1,0 +1,14 @@
+colorthief
+darkdetect
+latex2mathml
+numpy
+Pillow
+PyQt5
+pyqt5_frameless_window
+PyQt5_sip
+scipy
+PyQtWebEngine
+PyQtWebEngine-Qt5
+pywin32==310; sys_platform == 'win32'
+opencv-python>=4.8.0
+openai>=1.12.0

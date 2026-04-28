@@ -1,0 +1,7 @@
+{
+  "start_stop_record": "space",
+  "start_playback": "v",
+  "stop_playback": "z",
+  "back_point": "b",
+  "emergency_stop": "f12"
+}
